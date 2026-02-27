@@ -1,2 +1,13 @@
-<h1>Lists#index</h1>
+<h1>Page Index de la Liste</h1>
 <p>Find me in app/views/lists/index.html.erb</p>
+<div class="container">
+  <div> <%= link_to"new list", new_list_path() %></div>
+  <div>
+    <ul>
+      <% @lists.each do |list| %>
+      <li><%= link_to list.name, list_path(list) %></li>
+      <% end %>
+    </ul>
+
+  </div>
+</div>
